@@ -1,0 +1,8 @@
+# Chi dua ma nguon len kho, khong dua ban ve
+*.dwg
+*.dxf
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+*.cfg
